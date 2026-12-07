@@ -184,11 +184,13 @@ jobs:
           fi
           echo "primary=$PRIMARY" >> "$GITHUB_OUTPUT"
 
-      - name: Publish to Modrinth
+      - name: Publish to Modrinth + CurseForge
         uses: ehshit/ehmc-publish-action@v1.0.0
         with:
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
           modrinth-id: ${{ vars.MODRINTH_PROJECT_ID }}
+          curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
+          curseforge-id: ${{ vars.CURSEFORGE_PROJECT_ID }}
           version: v${{ needs.prepare.outputs.version }}+${{ matrix.game_version }}
           name: Eh's API v${{ needs.prepare.outputs.version }} for ${{ matrix.game_version }}
           game-versions: ${{ matrix.game_version }}
