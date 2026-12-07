@@ -88,4 +88,11 @@ publishing {
             from(components["java"])
         }
     }
+
+    repositories {
+        maven {
+            name = "mavenRepo"
+            url = rootProject.layout.buildDirectory.dir("maven-repo").get().asFile.toURI()
+        }
+    }
 }
