@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "eh_api",
+  "version": "${version}",
+  "name": "Eh's API",
+  "description": "Puts stuff that can (or not) be handy for you!",
+  "authors": [
+    "Swilia"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/project/CBykXdyv",
+    "sources": "https://github.com/ehshit/ehapi",
+    "issues": "https://github.com/ehshit/ehapi/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/eh_api/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "gay.ehuh.api.main.EhApiClient"
+    ],
+    "main": [
+      "gay.ehuh.api.main.EhApi"
+    ]
+  },
+  "mixins": [
+    "eh_api.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader}",
+    "fabric-language-kotlin": ">=${kotlin_loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft}"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.modrinth": "https://modrinth.com/project/CBykXdyv"
+      },
+      "badges": [
+        "library"
+      ],
+      "update_checker": true
+    }
+  }
+}

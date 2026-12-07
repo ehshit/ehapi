@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "gay.ehuh.api.mixin",
+  "compatibilityLevel": "JAVA_${java}",
+  "mixins": [
+    "EhTitleScreenMixin",
+    "EhCubeMapRendererMixin",
+    "EhCubeMapRendererAccessor",
+    "EhModernCubeMapRendererMixin",
+    "EhWindowMixin"
+  ],
+  "client": [
+    "EhCrashReportMixin",
+    "EhCrashLoreMixin",
+    "EhSplashTextMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
